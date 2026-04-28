@@ -1,0 +1,23 @@
+{
+  "name": "zai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "eg1": "node src/eg1.js",
+    "eg2": "node src/eg2.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.1",
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.53",
+    "ai": "^6.0.168",
+    "ai-sdk-zhipu": "^0.0.2",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "zod": "^4.3.6"
+  }
+}
