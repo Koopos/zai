@@ -3,9 +3,9 @@ import 'dotenv/config'
 
 const localModel = createOpenAI({
   apiKey:  process.env.API_KEY,
-  baseURL: 'http://172.16.0.149:3000/v1',
+  baseURL: process.env.BASE_URL,
 });
 
-const model = localModel.chat('ysjx')
+const model = localModel.chat(process.env.MODEL_NAME)
 
 export default model

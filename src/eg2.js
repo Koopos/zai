@@ -32,6 +32,13 @@ const res= await generateText({
 })
 messages.push(...res.response.messages);
 
-console.log(JSON.stringify(messages))
+const res2 = await generateText({
+    model: model,
+    tools: {
+        weatherTool
+    },
+    messages
+})
 
-console.log(res.text)
+
+console.log(res2.text)
